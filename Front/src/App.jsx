@@ -26,7 +26,7 @@ const App= () => {
       <Toaster/>
       <Navbar />      
       <Routes>
-        <Route path={"/"} element={<Homepage />}/>
+        <Route path={"/"} element={<Homepage />} />
         <Route path={"/movie/:id"} element={<MoviePage />} />
         <Route path={"/Signin"} element={<SignIn />} />
         <Route path={"/Signup"} element={<SignUp />} />
