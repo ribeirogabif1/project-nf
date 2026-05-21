@@ -4,7 +4,7 @@ import axios from "axios";
 
 axios.defaults.withCredentials = true;
 
-const API_URL = "https://projectnf.onrender.com";
+const API_URL = "https://projectnf-88p0.onrender.com";
 
 export const useAuthStore = create((set) => ({
 
