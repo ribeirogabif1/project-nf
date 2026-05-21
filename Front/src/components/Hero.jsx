@@ -3,7 +3,7 @@ import {Bookmark, Play} from 'lucide-react'
 import { useEffect, useState } from 'react'
 import { Link } from "react-router";
 
-// ✅ Movido para fora do componente + usando .env
+
 const options = {
   method: 'GET',
   headers: {
@@ -25,7 +25,7 @@ const Hero = () => {
         }
       })
       .catch(err => console.error(err));
-  }, []) // ✅ sem avisos agora, pois options é externo
+  }, []) // 
 
   if (!movie) {
     return <p>Loading..</p>;

@@ -5,7 +5,7 @@ import MoviePage from './pages/Moviepage';
 import SignIn from './pages/SignIn';
 import SignUp from './pages/SignUp';
 import SearchPage from './pages/SearchPage';
-import CategoryPage from './pages/CategoryPage'
+import CategoryPage from './pages/CategoryPage';
 import { Toaster } from 'react-hot-toast';
 import { useAuthStore } from './store/authStore';
 import { useEffect } from 'react';
