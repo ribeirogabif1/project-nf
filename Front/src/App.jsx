@@ -31,7 +31,7 @@ const App= () => {
         <Route path={"/Signin"} element={<SignIn />} />
         <Route path={"/Signup"} element={<SignUp />} />
         <Route path={"/search"} element={<SearchPage />} />
-        <Route path={"/category/:category"} element={<CategoryPage />} />
+        <Route path={"/category/:category"} element={<Categorypage />} />
 
       </Routes>
     </div>  
